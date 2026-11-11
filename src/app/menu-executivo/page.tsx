@@ -32,7 +32,7 @@ import { FAQ_GLOBAL } from "@/utils/constants";
 export const metadata: Metadata = {
   title: "Menu Executivo",
   description:
-    "Menu executivo com diárias ao almoço em Oliveira de Azeméis. Pratos do dia atualizados.",
+    "Menu executivo em Oliveira de Azeméis, servido apenas ao almoço, de segunda a sábado. Consulte os pratos do dia.",
   keywords: [
     "menu executivo",
     "diárias",
@@ -89,7 +89,10 @@ export default async function Page() {
       </Script>
       <Wrapper className="flex flex-col py-12 lg:py-20 min-h-screen">
         {/* Header */}
-        <PageHeader subtitle="Almoço" title="Menu Executivo">
+        <PageHeader
+          title="Menu Executivo"
+          description="Servido apenas ao almoço, de segunda a sábado."
+        >
           <div className="flex items-center gap-4 mt-2">
             <div className="h-px w-8 bg-secondary/20"></div>
             <p className="font-inter text-secondary/60 text-sm uppercase tracking-widest">

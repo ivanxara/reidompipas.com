@@ -45,9 +45,9 @@ export const FAQ_GLOBAL = [
       "O Menu Executivo pode ser consultado diariamente nos nossos stories do Instagram ou aqui no site, na página “Menu Executivo”.",
   },
   {
-    question: "Há Menu Executivo ao fim de semana?",
+    question: "Quando é servido o Menu Executivo?",
     answer:
-      "O Menu Executivo é servido nos dias úteis ao almoço e também ao sábado ao almoço.",
+      "O Menu Executivo é servido apenas ao almoço, de segunda a sábado.",
   },
   {
     question: "Qual é o horário de funcionamento?",
